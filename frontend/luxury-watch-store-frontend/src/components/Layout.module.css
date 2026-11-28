@@ -1,0 +1,30 @@
+.shell { min-height: 100vh; display:flex; flex-direction:column; }
+.header { position:sticky; top:0; z-index:20; background:rgba(16,16,15,.92); backdrop-filter:blur(16px); border-bottom:1px solid #ffffff12; }
+.headerInner { max-width:1240px; margin:auto; padding:0 28px; height:82px; display:flex; align-items:center; justify-content:space-between; gap:28px; }
+.logo { display:flex; align-items:center; gap:10px; color:#f4f0e8; text-decoration:none; font-size:22px; font-weight:800; letter-spacing:1px; white-space:nowrap; }
+.logoMark { width:42px; height:42px; display:grid; place-items:center; color:#c9a96e; border:1px solid #c9a96e80; border-radius:50%; }
+.logoSub { display:block; font-size:8px; letter-spacing:2px; color:#a69b88; font-weight:500; }
+.nav { display:flex; align-items:center; gap:32px; }
+.nav a,.footerLinks a { color:#aaa49a; text-decoration:none; font-size:13px; transition:.2s; }
+.nav a:hover,.nav a.active,.footerLinks a:hover { color:#d7b77b; }
+.actions { display:flex; align-items:center; gap:18px; }
+.iconLink { color:#d6d0c5; display:flex; }
+.accountButton { display:flex; align-items:center; gap:8px; padding:10px 15px; color:#161512; background:#c9a96e; border:0; border-radius:8px; text-decoration:none; font:inherit; font-size:12px; cursor:pointer; }
+.menuButton { display:none; background:none; color:#eee; border:0; }
+.footer { margin-top:auto; border-top:1px solid #ffffff12; background:#141412; }
+.footerInner { max-width:1240px; margin:auto; padding:38px 28px; display:flex; align-items:center; justify-content:space-between; gap:24px; color:#89847a; font-size:12px; }
+.footerLogo { color:#c9a96e; font-size:23px; font-weight:800; }
+.footerInner p { margin:6px 0 0; }
+.footerLinks { display:flex; gap:24px; }
+.copyright { direction:ltr; }
+@media(max-width:760px) {
+  .headerInner { height:70px; padding:0 16px; gap:12px; }
+  .menuButton { display:block; }
+  .logo { margin-left:auto; font-size:19px; }
+  .nav { display:none; position:absolute; top:70px; right:0; left:0; padding:20px; background:#191917; border-bottom:1px solid #ffffff18; flex-direction:column; align-items:stretch; gap:18px; }
+  .navOpen { display:flex; }
+  .actions { gap:12px; }
+  .accountButton { padding:9px 11px; }
+  .footerInner { flex-wrap:wrap; padding:28px 18px; }
+  .footerLinks { order:3; width:100%; flex-wrap:wrap; }
+}

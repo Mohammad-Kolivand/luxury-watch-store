@@ -1,0 +1,6 @@
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:#10100f; color:#f4f0e8; font-family:Vazirmatn,sans-serif; }
+button,input,select { font-family:inherit; }
+a { -webkit-tap-highlight-color:transparent; }
+::selection { background:#c9a96e; color:#171510; }

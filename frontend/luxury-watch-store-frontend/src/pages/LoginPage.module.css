@@ -1,0 +1,8 @@
+.page { min-height:calc(100vh - 160px); display:grid; grid-template-columns:1fr 1fr; }
+.visual { min-height:600px; display:flex; align-items:end; padding:65px; background:linear-gradient(0deg,#10100f 0%,#10100f44 70%),url("https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=1200&q=85") center/cover; }
+.visual>div>span,.kicker { color:#c9a96e; font-size:10px; letter-spacing:2px; }.visual h2 { font-size:43px; line-height:1.6; font-weight:500; }.visual em { color:#d7b77b; font-style:normal; }.visual p { color:#c0b9ad; font-size:12px; }
+.formSide { display:grid; place-items:center; padding:45px 25px; }.form { width:min(390px,100%); display:flex; flex-direction:column; gap:17px; }.icon { width:48px; height:48px; border:1px solid #c9a96e77; color:#c9a96e; border-radius:50%; display:grid; place-items:center; }.form h1 { font-size:28px; margin:0; }.form>p { color:#99938a; font-size:12px; margin:-10px 0 8px; }
+.password { position:relative; }.password button { position:absolute; left:12px; top:15px; color:#aaa49a; background:none; border:0; cursor:pointer; }
+.form :global(.MuiOutlinedInput-root) { background:#191917; }.form :global(.MuiInputLabel-root) { font-size:13px; }.form :global(.MuiFormHelperText-root) { font-size:10px; }
+.form :global(.MuiButton-root) { background:#c9a96e; color:#15140f; margin-top:5px; }.note { color:#928b80; font-size:10px; line-height:2; padding:12px; background:#191917; border-radius:8px; }.back { text-align:center; color:#c9a96e; text-decoration:none; font-size:11px; }
+@media(max-width:760px) { .page { grid-template-columns:1fr; }.visual { min-height:250px; padding:30px; }.visual h2 { font-size:29px; margin:10px 0; }.formSide { padding:45px 22px 70px; } }

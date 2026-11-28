@@ -1,0 +1,14 @@
+.venv/
+.venv_old/
+venv/
+**/node_modules/
+**/dist/
+**/__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+.env
+**/.env
+.pytest_cache/
+staticfiles/
+.DS_Store

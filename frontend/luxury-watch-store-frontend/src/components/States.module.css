@@ -1,0 +1,6 @@
+.state { min-height:220px; display:flex; align-items:center; justify-content:center; gap:12px; color:#c9a96e; }
+.spin { animation:spin 1s linear infinite; } @keyframes spin { to { transform:rotate(360deg); } }
+.error,.empty { min-height:230px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; color:#c9a96e; gap:8px; padding:24px; }
+.error p,.empty p { color:#aaa49a; margin:0; }
+.error button { background:#c9a96e; border:0; border-radius:8px; padding:9px 16px; cursor:pointer; font:inherit; }
+.empty span { font-size:36px; }.empty h3 { color:#eee9df; margin:4px 0; }
